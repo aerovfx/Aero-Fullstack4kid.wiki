@@ -2,10 +2,10 @@ Dependencies
 YesYouKen edited this page on Jun 7 · [10 revisions](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Dependencies/_history)
  Pages 28
 Find a page…
-[Home](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki)
-[API](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API)
-[Change model folder location](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Change-model-folder-location)
-[Command Line Arguments and Settings](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings)
+1. [Home](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki)
+2. [API](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/API)
+3. [Change model folder location](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Change-model-folder-location)
+4. [Command Line Arguments and Settings](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Command-Line-Arguments-and-Settings)
 [Contributing](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Contributing)
 [Custom Images Filename Name and Subdirectory](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Custom-Images-Filename-Name-and-Subdirectory)
 [Custom Scripts](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Custom-Scripts)
